@@ -5,19 +5,94 @@
   "category": "anime",
   "providers": [
     {
-      "id": "example-anime",
-      "name": "Example Anime Provider",
-      "version": "0.1.0",
-      "description": "Non-production example showing the provider entry format.",
+      "id": "archive-open-animation",
+      "name": "Internet Archive Open Animation",
+      "version": "1.0.0",
+      "description": "Public-domain classic animation, animated shorts, and multi-episode cartoons from archive.org with subtitles and genuine language metadata.",
+      "author": "KAVYOR",
+      "language": [
+        "en",
+        "ja",
+        "hi"
+      ],
+      "supportedContentTypes": [
+        "ANIME"
+      ],
+      "capabilities": [
+        "search",
+        "anime_catalog",
+        "popular",
+        "details",
+        "episodes",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/anime/archive-open-animation.js",
+      "sha256": "0fd6b62406426d85c25211599ca72a896450f3af978f851e1cb2271662340e71",
+      "allowedHosts": [
+        "archive.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
+    },
+    {
+      "id": "blender-open-animation",
+      "name": "Blender PeerTube Open Animation",
+      "version": "1.0.0",
+      "description": "Creative Commons animated open movies and shorts from Blender PeerTube with HLS playlists, MP4 files, and WebVTT captions.",
+      "author": "KAVYOR",
       "language": [
         "en"
       ],
-      "capabilities": [
-        "search"
+      "supportedContentTypes": [
+        "ANIME"
       ],
-      "script": "../providers/anime/example-anime.js",
-      "enabledByDefault": false,
-      "status": "template"
+      "capabilities": [
+        "search",
+        "anime_catalog",
+        "popular",
+        "details",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/anime/blender-open-animation.js",
+      "sha256": "9428651a56e8da7703571b8b96f6a00374d9d4bfd7739a04377e5c4a617c2595",
+      "allowedHosts": [
+        "video.blender.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
+    },
+    {
+      "id": "wikimedia-open-animation",
+      "name": "Wikimedia Commons Open Animation",
+      "version": "1.0.0",
+      "description": "Creative Commons and public-domain animated films up to 4K with adaptive HLS/DASH streams and multi-language TimedText subtitles.",
+      "author": "KAVYOR",
+      "language": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "supportedContentTypes": [
+        "ANIME"
+      ],
+      "capabilities": [
+        "search",
+        "anime_catalog",
+        "popular",
+        "details",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/anime/wikimedia-open-animation.js",
+      "sha256": "25d93076aa5aca21fbd47d3dcb8e8331385b3c306211e5af55d987c593eb2388",
+      "allowedHosts": [
+        "commons.wikimedia.org",
+        "upload.wikimedia.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
     }
   ]
 }

@@ -5,19 +5,96 @@
   "category": "movies",
   "providers": [
     {
-      "id": "example-movies",
-      "name": "Example Movies Provider",
-      "version": "0.1.0",
-      "description": "Non-production example showing the provider entry format.",
+      "id": "wikimedia-open-cinema",
+      "name": "Wikimedia Commons Open Cinema",
+      "version": "1.0.0",
+      "description": "Creative Commons and public-domain open films up to 4K with adaptive HLS/DASH streams and multi-language TimedText subtitles.",
+      "author": "KAVYOR",
+      "language": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "supportedContentTypes": [
+        "MOVIE"
+      ],
+      "capabilities": [
+        "search",
+        "movie_catalog",
+        "popular",
+        "details",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/movies/wikimedia-open-cinema.js",
+      "sha256": "dc0beba0a8ada97befe9a6b2e9108a21abdfa9c73bf4ae2d3ea3985bccb65f50",
+      "allowedHosts": [
+        "commons.wikimedia.org",
+        "upload.wikimedia.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
+    },
+    {
+      "id": "blender-open-movies",
+      "name": "Blender PeerTube Open Movies",
+      "version": "1.0.0",
+      "description": "Official Blender Studio open movies and shorts via PeerTube API with HLS playlists, progressive MP4s, and WebVTT captions.",
+      "author": "KAVYOR",
       "language": [
         "en"
       ],
-      "capabilities": [
-        "search"
+      "supportedContentTypes": [
+        "MOVIE"
       ],
-      "script": "../providers/movies/example-movie.js",
-      "enabledByDefault": false,
-      "status": "template"
+      "capabilities": [
+        "search",
+        "movie_catalog",
+        "popular",
+        "details",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/movies/blender-open-movies.js",
+      "sha256": "d4dae0faff3e8da769276247b9f95e5664a06180fe267ddb803ac031890a3c03",
+      "allowedHosts": [
+        "video.blender.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
+    },
+    {
+      "id": "archive-world-cinema",
+      "name": "Internet Archive World Cinema",
+      "version": "1.0.0",
+      "description": "Public-domain feature films, classic television, and world cinema from archive.org supporting English, Hindi, and Japanese metadata.",
+      "author": "KAVYOR",
+      "language": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "supportedContentTypes": [
+        "MOVIE",
+        "TV"
+      ],
+      "capabilities": [
+        "search",
+        "movie_catalog",
+        "tv_catalog",
+        "popular",
+        "details",
+        "episodes",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/movies/archive-world-cinema.js",
+      "sha256": "6c27bf33b57ff7680a8f032303f520d4591e4eba989abeac0f8eb5b18598f677",
+      "allowedHosts": [
+        "archive.org"
+      ],
+      "enabledByDefault": true,
+      "status": "active"
     }
   ]
 }

@@ -49,6 +49,9 @@
           "description": {
             "type": "string"
           },
+          "author": {
+            "type": "string"
+          },
           "language": {
             "type": "array",
             "items": {
@@ -63,6 +66,26 @@
           },
           "script": {
             "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[A-Fa-f0-9]{64}$"
+          },
+          "allowedHosts": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "supportedContentTypes": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "ANIME",
+                "MOVIE",
+                "TV"
+              ]
+            }
           },
           "enabledByDefault": {
             "type": "boolean"
