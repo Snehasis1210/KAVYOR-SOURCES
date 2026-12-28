@@ -1,0 +1,23 @@
+{
+  "id": "kavyor-anime",
+  "name": "KAVYOR Anime Providers",
+  "version": "1.0.0",
+  "category": "anime",
+  "providers": [
+    {
+      "id": "example-anime",
+      "name": "Example Anime Provider",
+      "version": "0.1.0",
+      "description": "Non-production example showing the provider entry format.",
+      "language": [
+        "en"
+      ],
+      "capabilities": [
+        "search"
+      ],
+      "script": "../providers/anime/example-anime.js",
+      "enabledByDefault": false,
+      "status": "template"
+    }
+  ]
+}

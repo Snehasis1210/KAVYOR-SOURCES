@@ -1,0 +1,19 @@
+{
+  "id": "kavyor-sources",
+  "name": "KAVYOR Sources",
+  "description": "Parent repository for independent KAVYOR anime and movie providers.",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "categories": [
+    {
+      "id": "anime",
+      "name": "Anime",
+      "manifest": "manifests/anime.json"
+    },
+    {
+      "id": "movies",
+      "name": "Movies",
+      "manifest": "manifests/movies.json"
+    }
+  ]
+}

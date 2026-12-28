@@ -1,0 +1,23 @@
+{
+  "id": "kavyor-movies",
+  "name": "KAVYOR Movies Providers",
+  "version": "1.0.0",
+  "category": "movies",
+  "providers": [
+    {
+      "id": "example-movies",
+      "name": "Example Movies Provider",
+      "version": "0.1.0",
+      "description": "Non-production example showing the provider entry format.",
+      "language": [
+        "en"
+      ],
+      "capabilities": [
+        "search"
+      ],
+      "script": "../providers/movies/example-movie.js",
+      "enabledByDefault": false,
+      "status": "template"
+    }
+  ]
+}
