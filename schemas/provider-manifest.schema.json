@@ -52,6 +52,26 @@
           "author": {
             "type": "string"
           },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "copyright": {
+            "type": "string",
+            "minLength": 1
+          },
+          "runtime": {
+            "type": "string",
+            "enum": [
+              "COMMUNITY_JS",
+              "NUVIO_JS"
+            ]
+          },
           "language": {
             "type": "array",
             "items": {

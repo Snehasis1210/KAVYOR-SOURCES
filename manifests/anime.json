@@ -93,6 +93,150 @@
       ],
       "enabledByDefault": true,
       "status": "active"
+    },
+    {
+      "id": "aniflow-yuri",
+      "name": "AniFlow Yuri",
+      "version": "1.0.0",
+      "runtime": "COMMUNITY_JS",
+      "description": "Anime catalog, SUB & DUB HLS stream resolver, subtitles, and embedded fallback powered by AniList GraphQL, Aniembed (Yuki/Yuri), and Animex.",
+      "author": "AniFlow / KAVYOR-SOURCES",
+      "sourceUrl": "https://github.com/realmichaelstetson/AniFlow-API",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 AniFlow & KAVYOR-SOURCES contributors",
+      "language": [
+        "ja",
+        "en"
+      ],
+      "supportedContentTypes": [
+        "ANIME"
+      ],
+      "capabilities": [
+        "search",
+        "anime_catalog",
+        "popular",
+        "details",
+        "episodes",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/anime/aniflow-yuri.js",
+      "sha256": "04e82fd0e34984e492deb89d166e61bbd8ad53ca01f420f831ee22e3eee82ce1",
+      "allowedHosts": [
+        "graphql.anilist.co",
+        "aniembed.se",
+        "pp.animex.one"
+      ],
+      "configSchema": {
+        "version": 1,
+        "fields": [
+          {
+            "key": "audio_mode",
+            "label": "Audio Preference",
+            "type": "SELECT",
+            "required": false,
+            "defaultValue": "all",
+            "options": [
+              {
+                "value": "all",
+                "label": "Sub & Dub (All)"
+              },
+              {
+                "value": "sub",
+                "label": "Sub Only (Japanese)"
+              },
+              {
+                "value": "dub",
+                "label": "Dub Only (English)"
+              }
+            ]
+          },
+          {
+            "key": "prefer_quality",
+            "label": "Preferred Quality",
+            "type": "SELECT",
+            "required": false,
+            "defaultValue": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto"
+              },
+              {
+                "value": "1080p",
+                "label": "1080p"
+              },
+              {
+                "value": "720p",
+                "label": "720p"
+              }
+            ]
+          }
+        ]
+      },
+      "enabledByDefault": true,
+      "status": "active"
+    },
+    {
+      "id": "aniflow-zuri",
+      "name": "AniFlow Zuri",
+      "version": "1.0.0",
+      "runtime": "COMMUNITY_JS",
+      "description": "Anime catalog, SUB HLS stream resolver, subtitles, and embedded fallback powered by AniList GraphQL, Aniembed (Zuna/Zuri), and Animex.",
+      "author": "AniFlow / KAVYOR-SOURCES",
+      "sourceUrl": "https://github.com/realmichaelstetson/AniFlow-API",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 AniFlow & KAVYOR-SOURCES contributors",
+      "language": [
+        "ja"
+      ],
+      "supportedContentTypes": [
+        "ANIME"
+      ],
+      "capabilities": [
+        "search",
+        "anime_catalog",
+        "popular",
+        "details",
+        "episodes",
+        "streams",
+        "subtitles"
+      ],
+      "script": "../providers/anime/aniflow-zuri.js",
+      "sha256": "422fac4865b3a2b6bf05bfa41a1dfe98962e33877d27fd0b6a066c176ff8c1e3",
+      "allowedHosts": [
+        "graphql.anilist.co",
+        "aniembed.se",
+        "pp.animex.one"
+      ],
+      "configSchema": {
+        "version": 1,
+        "fields": [
+          {
+            "key": "prefer_quality",
+            "label": "Preferred Quality",
+            "type": "SELECT",
+            "required": false,
+            "defaultValue": "auto",
+            "options": [
+              {
+                "value": "auto",
+                "label": "Auto"
+              },
+              {
+                "value": "1080p",
+                "label": "1080p"
+              },
+              {
+                "value": "720p",
+                "label": "720p"
+              }
+            ]
+          }
+        ]
+      },
+      "enabledByDefault": true,
+      "status": "active"
     }
   ]
 }
